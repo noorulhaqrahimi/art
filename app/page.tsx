@@ -1,9 +1,9 @@
-import Image from "next/image";
+import Page from "./pages/Navigation/Page";
 
 export default function Home() {
   return (
    <>
-
+    <Page />
    </>
   );
 }
